@@ -1,0 +1,31 @@
+/* App.css - Additional component-specific styles */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, var(--bg) 0%, var(--bg-secondary) 100%);
+  transition: background 0.5s ease;
+}
+
+.main-container {
+  flex: 1;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Smooth transitions for theme changes - exclude form inputs */
+*:not(input):not(textarea):not(select) {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
